@@ -95,7 +95,7 @@ node test-pricing.mjs
 github:xiaoneil/dsh-plugins#path:/session-cost
 ```
 
-也可以克隆仓库后选择 `session-cost` 子目录，或下载 Release ZIP。完整步骤、更新和卸载方法见 [INSTALL.md](https://github.com/xiaoneil/dsh-plugins/blob/main/INSTALL.md)。
+也可以克隆仓库后在「添加插件」中填入 `session-cost` 子目录的绝对路径，或下载 Release ZIP。完整步骤、更新和卸载方法见 [INSTALL.md](https://github.com/xiaoneil/dsh-plugins/blob/main/INSTALL.md)。
 
 - 声明 `engines.dsh: ^0.4.0-rc.1`；本版本已在 Windows 11 的 Desktop 0.4.0-rc.2 中安装并激活。
 - 费用是估算值，价目、节假日表以及 DSH 的投影/slot 接口可能随版本变化；升级 DSH 后请重新核验。

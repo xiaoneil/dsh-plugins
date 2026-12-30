@@ -30,7 +30,7 @@ github:xiaoneil/dsh-plugins#path:/session-cost
 github:xiaoneil/dsh-plugins#path:/file-link-fix
 ```
 
-因为这是一个包含三个插件的单仓库，Git 地址必须带 `#path:/`；直接安装仓库根目录不会生效。如果 DSH 所在机器访问 GitHub 不稳定，先 `git clone` 仓库，再在「添加插件」里选择对应的子目录即可。
+因为这是一个包含三个插件的单仓库，Git 地址必须带 `#path:/`；直接安装仓库根目录不会生效。如果 DSH 所在机器访问 GitHub 不稳定，先 `git clone` 仓库，再在「添加插件」里填入对应子目录的绝对路径即可。
 
 ## 兼容性
 
@@ -89,4 +89,4 @@ github:xiaoneil/dsh-plugins#path:/session-cost
 github:xiaoneil/dsh-plugins#path:/file-link-fix
 ```
 
-Alternatively, clone this repository and select the corresponding subdirectory in **Add plugin**. See [INSTALL.md](INSTALL.md) for the full installation, update, uninstall, and troubleshooting guide (in Chinese). Licensed under [MIT](LICENSE).
+Alternatively, clone this repository and enter the absolute path of the corresponding subdirectory in **Add plugin**. See [INSTALL.md](INSTALL.md) for the full installation, update, uninstall, and troubleshooting guide (in Chinese). Licensed under [MIT](LICENSE).

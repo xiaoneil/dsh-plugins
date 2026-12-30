@@ -45,9 +45,9 @@ Follow the full guide at [INSTALL.md](https://github.com/xiaoneil/dsh-plugins/bl
 github:xiaoneil/dsh-plugins#path:/conversation-finder
 ```
 
-Or clone this repository and select the `conversation-finder` subdirectory. Versions of the companion plugins are listed in the [repository README](https://github.com/xiaoneil/dsh-plugins#readme).
+Or clone this repository and enter the absolute path of the `conversation-finder` subdirectory in **Add plugin**. Versions of the companion plugins are listed in the [repository README](https://github.com/xiaoneil/dsh-plugins#readme).
 
-也可以克隆仓库后选择 `conversation-finder` 子目录。其他插件见[仓库总览](https://github.com/xiaoneil/dsh-plugins#readme)。
+也可以克隆仓库后在「添加插件」中填入 `conversation-finder` 子目录的绝对路径。其他插件见[仓库总览](https://github.com/xiaoneil/dsh-plugins#readme)。
 
 ## License · 许可
 

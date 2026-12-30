@@ -34,7 +34,7 @@
 
 如果填写 Git 地址后提示网络错误、找不到仓库或安装失败，请改用下面的本地目录方法。
 
-## 3. 方法二：克隆仓库后选择本地目录
+## 3. 方法二：克隆仓库后填写本地路径
 
 适合网络访问 GitHub 不稳定、需要审计源码，或希望在本地保留一份可更新副本的情况。
 
@@ -45,7 +45,7 @@ git clone https://github.com/xiaoneil/dsh-plugins.git
 然后在 DSH 中：
 
 1. 点击 **插件** → **添加插件**。
-2. 在地址框中填入对应插件的**绝对目录**（每台机器按实际克隆位置填写），或按界面提示选择本地目录。例如：
+2. 在「包名或地址」中填入对应插件的**绝对路径**（每台机器按实际克隆位置填写）。例如：
 
    ```text
    C:\Users\你的用户名\dsh-plugins\conversation-finder
@@ -54,7 +54,7 @@ git clone https://github.com/xiaoneil/dsh-plugins.git
    ```
 
 3. 点击 **安装** 并确认。重复操作以安装其余插件。
-4. 不要把 `dsh-plugins` 仓库根目录作为插件目录选择；必须选择 `conversation-finder`、`session-cost` 或 `file-link-fix` 子目录。
+4. 不要把 `dsh-plugins` 仓库根目录填入；请填写 `conversation-finder`、`session-cost` 或 `file-link-fix` 子目录的绝对路径。
 
 ### macOS / Linux
 
@@ -62,7 +62,7 @@ git clone https://github.com/xiaoneil/dsh-plugins.git
 git clone https://github.com/xiaoneil/dsh-plugins.git
 ```
 
-然后选择例如 `$HOME/dsh-plugins/conversation-finder` 这个绝对目录。`file-link-fix` 只用于 Windows，可跳过。
+然后填入例如 `$HOME/dsh-plugins/conversation-finder` 这个绝对路径。`file-link-fix` 只用于 Windows，可跳过。
 
 ## 4. 方法三：下载 Release ZIP
 
@@ -74,7 +74,7 @@ git clone https://github.com/xiaoneil/dsh-plugins.git
    - [file-link-fix-v1.0.0](https://github.com/xiaoneil/dsh-plugins/releases/tag/file-link-fix-v1.0.0) — `file-link-fix-v1.0.0.zip`
 
 3. 解压压缩包，得到一个插件目录（例如 `conversation-finder`）。
-4. 在 DSH 的 **插件** → **添加插件** 中选择这个解压后的目录，点击 **安装**。
+4. 在 DSH 的 **插件** → **添加插件** 中填入这个解压后的插件目录的绝对路径，点击 **安装**。
 5. 不要解压到 DSH 的安装目录或 profile 目录中。
 
 ## 5. 安装后验证

@@ -43,7 +43,7 @@ DSH 会把消息中的本地文件链接解析为文件资源地址，再由右�
 github:xiaoneil/dsh-plugins#path:/file-link-fix
 ```
 
-也可以克隆仓库后选择 `dsh-plugins/file-link-fix` 子目录，或下载对应的 Release ZIP。完整步骤见 [INSTALL.md](https://github.com/xiaoneil/dsh-plugins/blob/main/INSTALL.md)。
+也可以克隆仓库后在「添加插件」中填入 `dsh-plugins/file-link-fix` 子目录的绝对路径，或下载对应的 Release ZIP。完整步骤见 [INSTALL.md](https://github.com/xiaoneil/dsh-plugins/blob/main/INSTALL.md)。
 
 安装后刷新 DSH，或按提示重启。这个插件只在 Windows 上有用，也只受影响于走文件预览/侧栏资源打开流程的链接。
 
