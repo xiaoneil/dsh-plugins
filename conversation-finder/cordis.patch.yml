@@ -1,0 +1,3 @@
+- insert:
+    - id: conversation-finder
+      name: '@local/dsh-conversation-finder'

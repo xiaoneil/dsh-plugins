@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation finder",
+    "description": "Searches the current conversation and jumps between keyword matches. Open it from the magnifier button in the session header or the default shortcut (Ctrl/⌘+Shift+F on Desktop, Ctrl/⌘+Alt+F on Web; rebindable as Search current conversation in Keyboard shortcuts). Every match is highlighted and the current match is brought into view; press Enter for the next match, Shift+Enter for the previous one, and Esc to close. Search is a case-insensitive literal match over visible text in this session's Chat view only, not other sessions or files; text hidden in collapsed sections is skipped. Earlier history in the current session loads automatically when needed."
+  }
+}

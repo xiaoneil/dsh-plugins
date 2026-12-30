@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session cost estimate",
+    "description": "Shows an estimated cost beside the session token usage in the composer footer. It prices DeepSeek V4.1 Flash by default using official CNY time-of-day rates, judging each usage record at its own timestamp. Cache-hit, cache-miss, cache-write, and output tokens are included."
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: file-link-fix
+      name: '@local/dsh-file-link-fix'

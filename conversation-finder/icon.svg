@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="cfinder-bubble-gradient" x1="7" y1="7" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F8DFF"/>
+      <stop offset="1" stop-color="#3FCBB7"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 6.75h16A4.75 4.75 0 0 1 30.75 11.5v9.25A4.75 4.75 0 0 1 26 25.5h-8.2l-6.55 4.9 1.15-4.9H10a4.75 4.75 0 0 1-4.75-4.75V11.5A4.75 4.75 0 0 1 10 6.75Z" stroke="url(#cfinder-bubble-gradient)" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="15.65" cy="15.5" r="3.65" stroke="#4F8DFF" stroke-width="2.25"/>
+  <path d="m18.45 18.3 3.3 3.3" stroke="#3FCBB7" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
